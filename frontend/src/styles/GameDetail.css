@@ -1,0 +1,123 @@
+.game-detail {
+  width: 100%;
+}
+
+.game-detail-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.game-detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.game-detail-image {
+  width: 100%;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1);
+}
+
+.game-detail-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.game-detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.game-detail-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.game-detail-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.game-rating, .game-release-date {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background-color: #f8fafc;
+  border-radius: 0.5rem;
+}
+
+.rating-label, .release-label {
+  font-weight: 600;
+  color: #64748b;
+  min-width: 80px;
+}
+
+.rating-value {
+  font-weight: 700;
+  color: #059669;
+  font-size: 1.125rem;
+}
+
+.release-date {
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.game-description {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.game-description h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.game-description p {
+  color: #475569;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .game-detail-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .game-detail-title {
+    font-size: 2rem;
+  }
+  
+  .game-description {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .game-detail-title {
+    font-size: 1.5rem;
+  }
+  
+  .game-description {
+    padding: 1rem;
+  }
+  
+  .game-rating, .game-release-date {
+    padding: 0.75rem;
+  }
+} 
